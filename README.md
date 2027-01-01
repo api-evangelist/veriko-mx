@@ -64,5 +64,163 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Veriko is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://veriko.mx/
+Veriko provides a platform to validate and confirm SPEI transfers in Mexico using official Bank of Mexico certificates. The service offers real‑time verification of payment receipts, ensuring merchants and fintechs can trust the authenticity of incoming transfers without handling sensitive banking credentials. Veriko’s solution emphasizes security, simplicity, and peace of mind for businesses handling electronic payments.
+
+**Areas:** Company · Fintech · Payments · Verification · Mexico
+
+## Veriko on APIs.io
+
+Everything profiled for Veriko is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/veriko-mx/](https://apis.io/providers/veriko-mx/)** — or go straight to one of the APIs or properties below.
+
+### APIs (12)
+
+- [Veriko Banxico Status API](https://apis.io/apis/veriko-mx/veriko-mx-banxico-status-api/) — Banxico CEP service health status and latency timeseries.
+- [Veriko Beneficiaries API](https://apis.io/apis/veriko-mx/veriko-mx-beneficiaries-api/) — Saved beneficiary accounts (CLABE, debit/credit card or phone) and bulk import.
+- [Veriko Billing API](https://apis.io/apis/veriko-mx/veriko-mx-billing-api/) — Subscription, invoices, credits, refunds and Stripe Checkout/Portal sessions.
+- [Veriko Dashboard API](https://apis.io/apis/veriko-mx/veriko-mx-dashboard-api/) — Dashboard summary aggregations.
+- [Veriko Finance API](https://apis.io/apis/veriko-mx/veriko-mx-finance-api/) — Monthly statement, SAT/fiscal reports and bulk CEP archive download.
+- [Veriko Insights API](https://apis.io/apis/veriko-mx/veriko-mx-insights-api/) — Self-scoped metrics — volume, latency, top banks, frequent beneficiaries.
+- [Veriko Plans API](https://apis.io/apis/veriko-mx/veriko-mx-plans-api/) — Subscription plan listing and self-service upgrade.
+- [Veriko Public API](https://apis.io/apis/veriko-mx/veriko-mx-public-api/) — Recursos públicos de sólo lectura — catálogo de bancos SPEI y otros datos abiertos.
+- [Veriko Usage API](https://apis.io/apis/veriko-mx/veriko-mx-usage-api/) — API usage statistics — summary, history, breakdown, limits and heatmap.
+- [Veriko Users API](https://apis.io/apis/veriko-mx/veriko-mx-users-api/) — Recursos de la cuenta del usuario actual — perfil, inicio y cierre de sesión, restablecimiento de contraseña, API key, 2FA, cambio de email y política de…
+- [Veriko Validations API](https://apis.io/apis/veriko-mx/veriko-mx-validations-api/) — SPEI transfer validation against Banxico CEP — direct fields and OCR receipts.
+- [Veriko Webhooks API](https://apis.io/apis/veriko-mx/veriko-mx-webhooks-api/) — Outgoing webhook subscriptions and delivery log.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Veriko Mx Webhooks](https://apis.io/asyncapis/veriko-mx/veriko-mx-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Veriko Agentic Access](https://apis.io/agentic-access/veriko-mx/veriko-mx-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [DashboardSummary](https://apis.io/schemas/veriko-mx/veriko-mx-dashboard-summary/)
+- [OcrValidationRequest](https://apis.io/schemas/veriko-mx/veriko-mx-ocr-validation-request/)
+- [PublicValidationListItem](https://apis.io/schemas/veriko-mx/veriko-mx-public-validation-list-item/)
+- [UserMeBundle](https://apis.io/schemas/veriko-mx/veriko-mx-user-me-bundle/)
+- [Validation](https://apis.io/schemas/veriko-mx/veriko-mx-validation/)
+- [ValidationRequest](https://apis.io/schemas/veriko-mx/veriko-mx-validation-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Veriko Mx Context](https://apis.io/jsonld/veriko-mx/veriko-mx-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Veriko API Rules](https://apis.io/rules/veriko-mx/veriko-mx-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Veriko Authentication](https://apis.io/security/veriko-mx/veriko-mx-authentication/)
+- [Veriko Domain Security](https://apis.io/security/veriko-mx/veriko-mx-domain-security/)
+- [Veriko Vulnerability Disclosure](https://apis.io/security/veriko-mx/veriko-mx-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Veriko Plans Pricing](https://apis.io/plans/veriko-mx/veriko-mx-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://veriko.mx/)
+- [Documentation](https://docs.veriko.mx)
+- [Getting started](https://docs.veriko.mx/es/quick-start)
+- [Pricing](https://veriko.mx/pricing)
+- [Changelog](https://docs.veriko.mx/es/changelog)
+- [Security](https://veriko.mx/security)
+- [Terms of service](https://veriko.mx/terms)
+- [Privacy policy](https://veriko.mx/privacy)
+- [GitHub](https://github.com/veriko-mx-labs)
+- [Status](https://veriko.mx/status)
+
+## API Evangelist rating
+
+**Kin Score 67.8** — exemplar · rubric 0.46.3 · scored 2027-01-01
+
+| Facet | Score |
+|---|---|
+| Discoverability | 83.9 |
+| Contract quality | 75.3 |
+| Contract governance | 79.1 |
+| Operational transparency | 50.0 |
+| Developer ergonomics | 55.1 |
+| Access clarity | 59.1 |
+
+**Agent readiness 69.0** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | verified |
+| Event Surface Described | verified |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | served (partial credit) |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | yes |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+| Account Automation | na |
+
+**Regulatory alignment 31.4** — Payments
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/veriko-mx/](https://apis.io/providers/veriko-mx/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Veriko: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/veriko-mx/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
